@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "additionalDirectories": ["~/Vault"],
+    "deny": [
+      "mcp__claude_ai_Gmail__*",
+      "mcp__claude_ai_Google_Drive__*",
+      "mcp__claude_ai_Google_Calendar__create_event",
+      "mcp__claude_ai_Google_Calendar__update_event",
+      "mcp__claude_ai_Google_Calendar__delete_event",
+      "mcp__claude_ai_Google_Calendar__respond_to_event",
+      "Bash(gh *)",
+      "Bash(python *)",
+      "Edit(~/Vault/**)",
+      "Edit(~/mds-answer-engine/**)",
+      "Edit(~/mds-answer-bank/**)",
+      "Edit(~/mds-textbooks/**)",
+      "Read(~/.ssh/**)",
+      "Read(~/.config/gh/**)",
+      "Read(~/.claude/.env)",
+      "Read(~/.claude/.credentials.json)",
+      "Read(~/agentic-os/obsidian-v2/.runtime/**)"
+    ]
+  }
+}
